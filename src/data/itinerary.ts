@@ -4,7 +4,7 @@ export const itinerarySample: ItineraryDay[] = [
   {
     id: 'day-1',
     date: '2026-12-17',
-    label: 'DAY 1',
+    label: '12/17',
     items: [
       {
         id: 'day1-1',
@@ -83,7 +83,7 @@ export const itinerarySample: ItineraryDay[] = [
   {
     id: 'day-2',
     date: '2026-12-18',
-    label: 'DAY 2',
+    label: '12/18',
     items: [
       {
         id: 'day2-1',
@@ -174,7 +174,7 @@ export const itinerarySample: ItineraryDay[] = [
   {
     id: 'day-3',
     date: '2026-12-19',
-    label: 'DAY 3',
+    label: '12/19',
     items: [
       {
         id: 'day3-1',
@@ -265,7 +265,7 @@ export const itinerarySample: ItineraryDay[] = [
   {
     id: 'day-4',
     date: '2026-12-20',
-    label: 'DAY 4',
+    label: '12/20',
     items: [
       {
         id: 'day4-1',
@@ -344,7 +344,7 @@ export const itinerarySample: ItineraryDay[] = [
   {
     id: 'day-5',
     date: '2026-12-21',
-    label: 'DAY 5',
+    label: '12/21',
     items: [
       {
         id: 'day5-1',
@@ -387,7 +387,7 @@ export const itinerarySample: ItineraryDay[] = [
   {
     id: 'day-6',
     date: '2026-12-22',
-    label: 'DAY 6',
+    label: '12/22',
     items: [
       {
         id: 'day6-1',
