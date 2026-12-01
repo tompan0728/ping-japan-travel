@@ -81,6 +81,11 @@ const buildSampleData = (): TravelAppData => ({
   notes: notesSample,
 })
 
+const formatItineraryDayLabel = (date: string, fallback: string) => {
+  const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(date)
+  return match ? `${match[2]}/${match[3]}` : fallback
+}
+
 const navItems: Array<{ key: PageKey; label: string; icon: typeof Home }> = [
   { key: 'home', label: '首頁', icon: Home },
   { key: 'itinerary', label: '行程', icon: CalendarDays },
@@ -1265,7 +1270,9 @@ function App() {
                     <div className="space-y-3">
                       <div className="rounded-2xl bg-[#eaf3f8] p-3">
                         <div className="text-[11px] uppercase tracking-[0.1em] text-[#668093]">當前旅遊日</div>
-                        <div className="mt-1 text-lg font-semibold text-[#173b59]">{selectedDay.label}</div>
+                        <div className="mt-1 text-lg font-semibold text-[#173b59]">
+                          {formatItineraryDayLabel(selectedDay.date, selectedDay.label)}
+                        </div>
                       </div>
                         {selectedDay.items.slice(0, 3).map((item) => (
                           <div key={item.id} className="flex items-center justify-between gap-3 rounded-2xl border border-[#dceaf1] bg-white p-3">
@@ -1386,7 +1393,7 @@ function App() {
                           : 'bg-[#edf5f8] text-[#3e586d]'
                       }`}
                     >
-                      {day.label}
+                      {formatItineraryDayLabel(day.date, day.label)}
                     </button>
                   ))}
                 </div>
