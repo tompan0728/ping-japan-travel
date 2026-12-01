@@ -1465,12 +1465,12 @@ function App() {
                       </div>
 
                       {expandedItemId !== item.id && (item.nearbyFoodTags ?? []).length > 0 && (
-                        <div className="mt-4 rounded-2xl border border-[#f2ddd7] bg-[#fff8f5] p-2">
+                        <div className="mt-4 rounded-2xl border border-[#c7dce8] bg-[#eef6fa] p-2">
                           <div className="flex flex-wrap gap-2">
                             {item.nearbyFoodTags?.map((tag, index) => (
                               <span
                                 key={`${item.id}-food-${index}`}
-                                className="rounded-full border border-[#f0d5cc] bg-white px-3 py-1.5 text-sm font-medium text-[#9b5b50]"
+                                className="rounded-full border border-[#b7d6e5] bg-white px-3 py-1.5 text-sm font-medium text-[#176fa5]"
                               >
                                 {tag}
                               </span>
@@ -1491,12 +1491,12 @@ function App() {
                       )}
 
                       {expandedItemId === item.id && (item.nearbyFoodTags ?? []).length > 0 && (
-                        <div className="mt-3 rounded-2xl border border-[#f2ddd7] bg-[#fff8f5] p-2">
+                        <div className="mt-3 rounded-2xl border border-[#c7dce8] bg-[#eef6fa] p-2">
                           <div className="flex flex-wrap gap-2">
                             {item.nearbyFoodTags?.map((tag, index) => (
                               <span
                                 key={`${item.id}-food-${index}`}
-                                className="rounded-full border border-[#f0d5cc] bg-white px-3 py-1.5 text-sm font-medium text-[#9b5b50]"
+                                className="rounded-full border border-[#b7d6e5] bg-white px-3 py-1.5 text-sm font-medium text-[#176fa5]"
                               >
                                 {tag}
                               </span>
